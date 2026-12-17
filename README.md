@@ -1,4 +1,4 @@
-# On the House website
+# Shake On It website
 
 The marketing page at https://onthehouseapp.com. One static file, no build step. GitHub Pages serves the main branch, so a push to main updates the site in about a minute.
 
