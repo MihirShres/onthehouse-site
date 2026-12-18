@@ -214,7 +214,6 @@ h3 { font-size: 18px; line-height: 1.3; letter-spacing: -0.005em; font-weight: 6
 .facts li { padding: 18px 0; border-bottom: 1px solid rgba(255, 255, 255, 0.18); display: grid; grid-template-columns: 168px minmax(0, 1fr); gap: 20px; }
 .facts strong { font-weight: 600; }
 .facts span { color: var(--on-brand-muted); }
-.band-fine { font-size: 15px; color: var(--on-brand-muted); max-width: 34em; }
 .band-art { display: flex; flex-direction: column; align-items: center; gap: 16px; padding: 72px 0; }
 .band-side { display: flex; flex-direction: column; gap: 16px; width: 256px; flex: none; }
 .band-art .phone { width: 322px; height: auto; box-shadow: 0 30px 60px -20px rgba(0, 0, 0, 0.5); }
@@ -252,7 +251,6 @@ tbody tr:last-child th, tbody tr:last-child td { border-bottom: 0; }
 .you { display: block; width: fit-content; margin-top: 6px; padding: 2px 8px; border-radius: 999px; background: var(--brand-soft); color: var(--brand-ink); font-size: 13px; font-weight: 600; }
 .price .amount { font-family: var(--font-head); font-weight: 700; font-size: 48px; line-height: 1; letter-spacing: -0.02em; margin: 6px 0 16px; font-variant-numeric: tabular-nums; }
 .price .amount span { font-family: var(--font-body); font-size: 17px; font-weight: 500; letter-spacing: 0; color: var(--muted); }
-.price-note { color: var(--ink-2); max-width: 26em; margin-bottom: 28px; }
 .price-foot { margin-top: 20px; }
 
 /* Rules */
@@ -275,17 +273,6 @@ summary:hover svg { color: var(--ink); }
 details p { padding: 0 44px 24px 0; color: var(--ink-2); max-width: 40em; }
 
 /* Join */
-.join { background: var(--brand); color: var(--white); padding: 0; }
-.join-row { display: flex; justify-content: space-between; align-items: center; gap: 32px; flex-wrap: wrap; padding-top: 72px; padding-bottom: 72px; }
-.join-row > div:first-child { display: flex; flex-direction: column; gap: 10px; }
-.join-cta { display: flex; flex-wrap: wrap; gap: 12px; }
-.join-row .btn { margin-top: 0; }
-.join-grid > div { padding: 80px 0; display: flex; flex-direction: column; align-items: flex-start; gap: 14px; }
-.join-grid > div + div { padding-left: 64px; border-left: 1px solid rgba(255, 255, 255, 0.18); }
-.join-grid > div:first-child { padding-right: 64px; }
-.join p { color: var(--on-brand-muted); max-width: 28em; }
-.join .btn { margin-top: 10px; }
-.join-who { font-size: 15px; font-weight: 500; color: var(--on-brand-muted); }
 
 /* Footer */
 footer { padding: 48px 0 56px; }
@@ -339,8 +326,6 @@ footer { padding: 48px 0 56px; }
   .side { padding: 24px 20px; }
   .side dl > div { grid-template-columns: 92px minmax(0, 1fr); gap: 12px; }
   .side .btn { align-self: stretch; }
-  .join-row { padding-top: 56px; padding-bottom: 56px; }
-  .join-cta { width: 100%; }
   .band-side { width: 100%; max-width: 322px; }
   .band-art .phone { width: 100%; max-width: 322px; }
   .controls-head, .rules-head { margin-bottom: 32px; }
@@ -359,11 +344,6 @@ footer { padding: 48px 0 56px; }
   .offers tbody th { padding-right: 0; }
   summary { font-size: 18px; min-height: 60px; }
   details p { padding-right: 0; }
-  .join-grid { grid-template-columns: minmax(0, 1fr); }
-  .join-grid > div { padding: 48px 0; }
-  .join-grid > div:first-child { padding-right: 0; }
-  .join-grid > div + div { padding-left: 0; border-left: 0; border-top: 1px solid rgba(255, 255, 255, 0.18); }
-  .join .btn { width: 100%; }
   .foot { flex-direction: column; gap: 20px; }
   .foot-links { margin: 0 0 0 -12px; }
 }
@@ -401,7 +381,6 @@ h1, h2 { font-family: var(--font-display); font-weight: 400 !important; letter-s
     <a class="wordmark" href="#top" aria-label="Shake On It, back to top"><svg aria-hidden="true" viewBox="0 0 100 100" width="30" height="30" style="color:var(--brand)"><circle cx="50" cy="50" r="46" fill="none" stroke="currentColor" stroke-width="4"/><circle cx="50" cy="50" r="38.5" fill="none" stroke="currentColor" stroke-width="2.5"/><g transform="translate(50 50) scale(.78) rotate(-35)"><path d="M-6.1 -26C-6.1 -16 -1.6 -15 -1.3 -8L-2.6 34A2.6 2.6 0 0 0 2.6 34L1.3 -8C1.6 -15 6.1 -16 6.1 -26Z" fill="currentColor"/><path d="M-5 -39V-25M0 -39V-25M5 -39V-25" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></g><g transform="translate(50 50) scale(.78) rotate(35)"><path d="M-1.3 -40C6 -35 6.6 -14 4.6 -5L-1.3 -5Z" fill="currentColor"/><path d="M-1.3 -3L1.4 -3L2.6 34A2.6 2.6 0 0 1 -2.6 34Z" fill="currentColor"/></g></svg><span>Shake On It</span></a>
     <nav class="nav-links" aria-label="Sections">
       <a href="#how">How it works</a>
-      <a href="#sides">What you sign up for</a>
       <a href="#pricing">Pricing</a>
       <a href="#questions">Questions</a>
     </nav>
@@ -418,12 +397,12 @@ h1, h2 { font-family: var(--font-display); font-weight: 400 !important; letter-s
   <div class="wrap hero-grid">
     <div class="hero-copy">
       <h1>A free meal for a post. Shake on it.</h1>
-      <p class="lead">A restaurant gives a local creator a free meal. The creator scans a QR code at the restaurant to claim it, then posts within 48 hours. No cash, no booking, nothing for staff to type.</p>
+      <p class="lead">Restaurants trade a menu item for a post from a local creator. No cash, no booking, nothing for staff to type.</p>
       <div class="hero-cta">
         <a class="btn brand" data-app="/join?role=business">List your restaurant</a>
         <a class="btn plain" data-app="/join?role=creator">Join as a creator</a>
       </div>
-      <p class="pilot"><i aria-hidden="true"></i><span>Pilot in Tempe and Scottsdale, Arizona. Free for restaurants.</span></p>
+      <p class="pilot"><i aria-hidden="true"></i><span>Pilot in Tempe and Scottsdale, Arizona</span></p>
     </div>
 
     <div>
@@ -484,7 +463,6 @@ h1, h2 { font-family: var(--font-display); font-weight: 400 !important; letter-s
   <div class="wrap">
     <div class="sec-head">
       <h2>How it works</h2>
-      <p class="sub">One visit, four steps. No booking and no haggling.</p>
     </div>
     <ol class="flow">
       <li><span class="who">Restaurant</span><h3>Lists an offer</h3><p>The post it wants, and the menu item that post earns.</p></li>
@@ -495,123 +473,30 @@ h1, h2 { font-family: var(--font-display); font-weight: 400 !important; letter-s
   </div>
 </section>
 
-<section class="tint" id="sides">
-  <div class="wrap">
-    <div class="sec-head">
-      <h2>What you're signing up for</h2>
-      <p class="sub">Everything each side gives, gets and has to do.</p>
-    </div>
-    <div class="sides">
-      <article class="side">
-        <h3>If you own a restaurant</h3>
-        <dl>
-          <div><dt>You give</dt><dd>An item from your menu. You pick it for each offer.</dd></div>
-          <div><dt>You get</dt><dd>A tagged post from a local creator, checked by Shake On It.</dd></div>
-          <div><dt>You do</dt><dd>List an offer once and put out your QR card. When a creator scans it, staff look at their pass and take the item off the bill.</dd></div>
-          <div><dt>You choose</dt><dd>The post you want (Instagram Story, Instagram Reel or TikTok) and the menu item for each follower level.</dd></div>
-          <div><dt>It costs</dt><dd>The food. No fee per post and no cut of the meal.</dd></div>
-        </dl>
-        <a class="btn brand" data-app="/join?role=business">List your restaurant</a>
-      </article>
-      <article class="side">
-        <h3>If you're a creator</h3>
-        <dl>
-          <div><dt>You get</dt><dd>A free menu item at each visit, with no monthly limit on free meals.</dd></div>
-          <div><dt>You give</dt><dd>The post the offer asks for, within 48 hours, tagged and marked as a free meal.</dd></div>
-          <div><dt>You do</dt><dd>Walk in, open the offer and scan the restaurant’s QR code. No reservation and nothing to claim ahead.</dd></div>
-          <div><dt>It costs</dt><dd>$9.99 a month after a free first month. At the table, the tip and anything else you order.</dd></div>
-          <div><dt>Know this</dt><dd>You need at least 1,000 followers. Miss a post and you're suspended for 30 days. Miss twice and you're out.</dd></div>
-        </dl>
-        <a class="btn plain" data-app="/join?role=creator">Join as a creator</a>
-      </article>
-    </div>
-  </div>
-</section>
-
-<section class="band on-brand" id="counting">
-  <div class="wrap band-grid">
-    <div class="band-copy">
-      <h2>See every visit and every post</h2>
-      <p class="lead">Each offer has the number of spots you set, and a spot is only used when a creator scans in at your restaurant. Your results page lists who came, what they got and whether they posted.</p>
-      <p class="band-fine">Only signed-in creators with 1,000 or more followers can claim, once every 30 days per restaurant. Anyone else who scans the code gets nothing.</p>
-    </div>
-    <div class="band-art">
-      <figure class="phone" aria-label="Restaurant view of the Results screen">
-        <div class="screen results">
-          <div class="statusbar"><span>9:41</span>
-            <svg width="40" height="12" viewBox="0 0 40 12" aria-hidden="true"><path d="M1 9h2v2H1zM5 7h2v4H5zM9 4.500h2V11H9zM13 2h2v9h-2z" fill="#16130F"/><rect x="21.500" y="1.500" width="15" height="9" rx="2.600" fill="none" stroke="#16130F" stroke-opacity=".45"/><rect x="23" y="3" width="11" height="6" rx="1.400" fill="#16130F"/><path d="M38 4.500v3" stroke="#16130F" stroke-opacity=".45" stroke-width="1.400" stroke-linecap="round"/></svg>
-          </div>
-          <div class="ph-body">
-            <span class="ph-back"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m14.500 6-6 6 6 6"/></svg>Back</span>
-            <div><div class="ph-kicker">Old Town Birria Co.</div><div class="ph-h1">Results</div></div>
-            <div class="ph-seg" aria-hidden="true"><span>30 days</span><span>90 days</span><span class="on">All time</span></div>
-            <div class="ph-summary">5 creator visits so far. 4 creators posted, for $91 of food at menu price.</div>
-            <div class="ph-stats">
-              <div><strong>$91</strong><span>Free food</span></div>
-              <div><strong>5</strong><span>Posts approved</span></div>
-              <div><strong>5</strong><span>Creator visits</span></div>
-              <div><strong>$18</strong><span>Free food per post</span></div>
-            </div>
-            <div class="ph-row"><div class="ph-section" style="margin-top:0">By creator</div><span class="ph-pillbtn">Download CSV</span></div>
-            <div class="ph-card ph-rt">
-              <div class="ph-tr head"><span>Creator</span><span>Posts</span><span>Free food</span></div>
-              <div class="ph-tr"><span>@mia.eats</span><strong>2/2</strong><strong>$36</strong></div>
-              <div class="ph-tr"><span>@joshbites</span><strong>1/1</strong><strong>$25</strong></div>
-              <div class="ph-tr"><span>@devon.az</span><strong>1/1</strong><strong>$22</strong></div>
-              <div class="ph-tr"><span>@azlunch</span><strong>1/1</strong><strong>$8</strong></div>
-            </div>
-          </div>
-        </div>
-      </figure>
-      <p class="band-sample">Sample results. Made-up numbers.</p>
-    </div>
-  </div>
-</section>
-
-<section id="offers">
-  <div class="wrap rate-grid">
-    <div class="rate-copy">
-      <h2>The restaurant decides what a post earns</h2>
-      <p class="sub">For each offer you pick the post you want and the menu item it earns. A creator with more followers can earn a bigger item. That part is up to you.</p>
-      <p class="sub">Creators see offers set for their follower level or lower. Offers that need more followers than they have are left out.</p>
-      <a class="text-link" data-app="/rules">Read all the rules</a>
-    </div>
-    <div>
-      <div class="rate-card">
-        <table class="offers">
-          <caption class="sr-only">Example of what one restaurant might list, by post type and follower count</caption>
-          <thead>
-            <tr><th scope="col">They post</th><th scope="col">1K–5K</th><th scope="col">5K–10K</th><th scope="col">10K+</th></tr>
-          </thead>
-          <tbody>
-            <tr><th scope="row">1 Instagram Story</th><td>2 tacos</td><td>3 tacos</td><td>3 tacos and a drink</td></tr>
-            <tr><th scope="row">1 Instagram Reel</th><td>Burrito</td><td>Burrito and a drink</td><td>Burrito plate for two</td></tr>
-            <tr><th scope="row">1 TikTok</th><td>Burrito</td><td>Burrito and a drink</td><td>Burrito plate for two</td></tr>
-          </tbody>
-        </table>
-      </div>
-      <p class="small rate-foot">An example from a made-up taco shop. Columns are the creator's follower count. Each restaurant picks its own items.</p>
-    </div>
-  </div>
-</section>
-
 <section class="tint" id="pricing">
   <div class="wrap">
     <div class="sec-head">
       <h2>Pricing</h2>
-      <p class="sub">This is the whole price list.</p>
     </div>
     <div class="sides">
       <article class="side price">
         <h3>Restaurants</h3>
         <p class="amount">Free</p>
-        <p class="price-note">No fee per post and no cut of the meal. Your only cost is the food you give away.</p>
+        <dl>
+          <div><dt>You give</dt><dd>A menu item you pick. No fee per post and no cut of the meal.</dd></div>
+          <div><dt>You get</dt><dd>A tagged post from a local creator, checked by Shake On It.</dd></div>
+          <div><dt>You do</dt><dd>Put out your QR card. Staff check the creator's pass and take the item off the bill.</dd></div>
+        </dl>
         <a class="btn brand" data-app="/join?role=business">List your restaurant</a>
       </article>
       <article class="side price">
         <h3>Creators</h3>
         <p class="amount">$9.99 <span>a month</span></p>
-        <p class="price-note">The first month is free. No monthly limit on free meals. You still pay the tip and anything you order beyond the free item.</p>
+        <dl>
+          <div><dt>You get</dt><dd>A free menu item at each visit, with no monthly limit. Your first month is free.</dd></div>
+          <div><dt>You give</dt><dd>The post the offer asks for, within 48 hours, tagged and marked #ad. You pay the tip and anything else you order.</dd></div>
+          <div><dt>Know this</dt><dd>You need 1,000 followers. Miss a post and you're suspended for 30 days. Miss twice and you're out.</dd></div>
+        </dl>
         <a class="btn plain" data-app="/join?role=creator">Join as a creator</a>
       </article>
     </div>
@@ -629,25 +514,13 @@ h1, h2 { font-family: var(--font-display); font-weight: 400 !important; letter-s
   </div>
 </section>
 
-<section class="join on-brand" id="join">
-  <div class="wrap join-row">
-    <div>
-      <h2>Join the pilot</h2>
-      <p>Tempe and Scottsdale, Arizona. Free for restaurants. $9.99 a month for creators after a free first month.</p>
-    </div>
-    <div class="join-cta">
-      <a class="btn light" data-app="/join?role=business">List your restaurant</a>
-      <a class="btn ghost" data-app="/join?role=creator">Join as a creator</a>
-    </div>
-  </div>
-</section>
 </main>
 
 <footer>
   <div class="wrap foot">
     <div class="foot-about">
       <a class="wordmark" href="#top" aria-label="Shake On It, back to top"><svg aria-hidden="true" viewBox="0 0 100 100" width="30" height="30" style="color:var(--brand)"><circle cx="50" cy="50" r="46" fill="none" stroke="currentColor" stroke-width="4"/><circle cx="50" cy="50" r="38.5" fill="none" stroke="currentColor" stroke-width="2.5"/><g transform="translate(50 50) scale(.78) rotate(-35)"><path d="M-6.1 -26C-6.1 -16 -1.6 -15 -1.3 -8L-2.6 34A2.6 2.6 0 0 0 2.6 34L1.3 -8C1.6 -15 6.1 -16 6.1 -26Z" fill="currentColor"/><path d="M-5 -39V-25M0 -39V-25M5 -39V-25" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></g><g transform="translate(50 50) scale(.78) rotate(35)"><path d="M-1.3 -40C6 -35 6.6 -14 4.6 -5L-1.3 -5Z" fill="currentColor"/><path d="M-1.3 -3L1.4 -3L2.6 34A2.6 2.6 0 0 1 -2.6 34Z" fill="currentColor"/></g></svg><span>Shake On It</span></a>
-      <p class="small">A pilot in Tempe and Scottsdale, Arizona. Shake On It never holds or moves money.</p>
+      <p class="small">Shake On It never holds or moves money.</p>
     </div>
     <nav class="foot-links" aria-label="Footer">
       <a data-app="/for-restaurants">For restaurants</a>
@@ -665,13 +538,11 @@ h1, h2 { font-family: var(--font-display); font-weight: 400 !important; letter-s
 {
   const APP = 'https://app.goshakeonit.com';
   const FAQ = [
-    ['What does it cost?', 'Restaurants pay nothing. Their only cost is the food they give away. Creators pay $9.99 a month after a free first month. Billing isn’t set up yet, so nobody is charged today.'],
-    ['Who decides what a creator gets?', 'The restaurant. For each offer it picks the post it wants and the menu item for each follower level. Creators see offers set for their level or lower.'],
-    ['Does Shake On It handle the bill?', 'No. Staff take the free item off at the restaurant’s own register. The creator pays the restaurant for the tip and anything else they order.'],
-    ['What if a creator eats and never posts?', 'They get a strike and are suspended for 30 days. A second strike removes them.'],
+    ['Does Shake On It handle the bill?', 'No. Staff take the free item off at the restaurant’s own register.'],
     ['Will a post bring in customers?', 'Shake On It can’t promise that, and it doesn’t track customers. You get tagged posts from local creators, and the only cost is the menu item you chose.'],
-    ['Can a restaurant ask for a good review?', 'No. The opinion is the creator’s own. Shake On It checks each post for the tag and the #ad disclosure, and approves it within 72 hours. The restaurant reviews nothing.'],
-    ['Who can join?', 'Restaurants in Tempe and Scottsdale, Arizona. Creators who are 18 or older with a public account and at least 1,000 followers.'],
+    ['Can a restaurant ask for a good review?', 'No. The opinion is the creator’s own. Shake On It checks each post for the tag and #ad and approves it within 72 hours. The restaurant reviews nothing.'],
+    ['How often can a creator visit?', 'Once every 30 days per restaurant. Anyone who scans the code without a qualifying account gets nothing.'],
+    ['Who can join?', 'Restaurants in Tempe and Scottsdale, Arizona. Creators who are 18 or older with a public account.'],
   ];
   const plus = '<svg aria-hidden="true" width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M10 4v12M4 10h12"/></svg>';
   document.getElementById('faq-list').innerHTML = FAQ.map(([q, a], i) => `<details${i ? '' : ' open'}><summary>${q}${plus}</summary><p>${a}</p></details>`).join('');
